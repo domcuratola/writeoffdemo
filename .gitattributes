@@ -1,0 +1,10 @@
+# RPG Maker files must never have their line endings changed
+*.rxdata binary
+*.rxproj binary
+*.ini    binary
+*.exe    binary
+*.dll    binary
+*.png    binary
+*.mp3    binary
+*.ogg    binary
+*.wav    binary
